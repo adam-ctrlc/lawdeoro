@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LawDeOro - Cagayan de Oro Legal Firm</title>
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="#" class="logo">LawDeOro</a>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#why-us">Why Us?</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#location">Location</a></li>
+          <li><a href="#contact" class="btn-primary">Contact Us</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <section id="hero" class="hero">
+      <div class="container hero-content">
+        <h2 class="tagline">The City of Golden Friendship</h2>
+        <h1>Defending Your Rights, <br />Securing Your Future.</h1>
+        <p>
+          Expert legal representation with a track record of success. We are
+          here to fight for you.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn-primary">Get a Free Consultation</a>
+          <a href="#about" class="btn-secondary">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-us" class="section">
+      <div class="container">
+        <h2 class="section-title">Why Choose Us?</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="icon">⚖️</div>
+            <h3>Experienced Attorneys</h3>
+            <p>
+              Over 20 years of combined experience in handling complex legal
+              matters.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="icon">🛡️</div>
+            <h3>Proven Track Record</h3>
+            <p>We have successfully recovered millions for our clients.</p>
+          </div>
+          <div class="feature-card">
+            <div class="icon">🤝</div>
+            <h3>Client-Centered</h3>
+            <p>
+              Your needs come first. We provide personalized attention to every
+              case.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section bg-light">
+      <div class="container about-container">
+        <div class="about-text">
+          <h2 class="section-title">About Our Firm</h2>
+          <p>
+            Founded in 2005, LawDeOro has established itself as a premier law
+            firm dedicated to excellence. We believe in integrity, transparency,
+            and relentless advocacy.
+          </p>
+          <p>
+            Our team consists of top-rated lawyers who specialize in various
+            fields including corporate law, family law, and criminal defense.
+          </p>
+        </div>
+        <div class="about-image">
+          <div class="image-placeholder">Our Team</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="location" class="section">
+      <div class="container">
+        <h2 class="section-title">Where to Find Us</h2>
+        <div class="location-content">
+          <div class="address-box">
+            <h3>Office Headquarters</h3>
+            <p>123 Legal Avenue, Somewhere 67<br />Asa Kaha Dapit, AKD 1000</p>
+            <p><strong>Phone:</strong> (212) 555-0123</p>
+            <p><strong>Email:</strong> info@lawdeoro.com</p>
+          </div>
+          <div class="map-placeholder"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section bg-dark">
+      <div class="container contact-container">
+        <h2 class="section-title text-white">Contact Us Today</h2>
+        <p class="text-white sub-text">
+          Fill out the form below and we will get back to you within 24 hours.
+        </p>
+
+        <form id="contact-form" class="contact-form">
+          <div class="form-group">
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Your Name"
+              autocomplete="name"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Your Email"
+              autocomplete="email"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="How can we help?"
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-block">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 LawDeOro. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="lib/jquery.js"></script>
+    <script src="scripts/app.js"></script>
+  </body>
+</html>
